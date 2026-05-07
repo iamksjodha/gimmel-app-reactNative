@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "505172879655",
+    "project_id": "gimmel",
+    "storage_bucket": "gimmel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505172879655:android:dc2770a481cfaa194ce102",
+        "android_client_info": {
+          "package_name": "com.gimmel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "505172879655-4nn3pk1str7ubqlva0938orbttpri6ts.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gimmel",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "505172879655-unfpo2p2ojlne6ul05eora035mdu71eb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gimmel",
+            "certificate_hash": "c463fa3b8518d52a2c9d65f0a7a06c993dfad293"
+          }
+        },
+        {
+          "client_id": "505172879655-unqljv6d3dom0lreuvemsioqnv9fscbs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXRMhgmu1tWWnOXlFliAupil2UJ6r-eYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "505172879655-svt7dd8m9k57r4b1mkfi0vvk8nar2cbp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "505172879655-6n6i5ibbcoghqbb8gfqq6ghtkqa9k81h.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.gimmel"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
